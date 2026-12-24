@@ -6,9 +6,9 @@
 
 Construo ecossistemas de software, APIs, produtos digitais e automações inteligentes com Python, TypeScript e agentes de IA.
 
-[![Portfólio](https://img.shields.io/badge/Portfólio-Em_Construção-amber?style=flat-square&logo=google-chrome&logoColor=white)](https://thiagonascimentobarbosapro.com)
-[![Status](https://img.shields.io/badge/Status-Estudante_ADS-10b981?style=flat-square)](https://thiagonascimentobarbosapro.com)
-[![Empresa](https://img.shields.io/badge/Fundador-TM_Sempre_Tecnologia-f97316?style=flat-square)](https://thiagonascimentobarbosapro.com)
+![Portfólio](https://img.shields.io/badge/Portfólio-Em_Construção-amber?style=flat-square&logo=google-chrome&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Estudante_ADS-10b981?style=flat-square)
+![Empresa](https://img.shields.io/badge/Fundador-TM_Sempre_Tecnologia-f97316?style=flat-square)
 
 </div>
 
@@ -117,7 +117,7 @@ Projetos web responsivos em produção com deploy contínuo (CI/CD via Vercel/Gi
 
 ### 📬 Contato Direto
 
-- 🌐 **Portfólio:** [thiagonascimentobarbosapro.com](https://thiagonascimentobarbosapro.com) *(Em desenvolvimento)*
+- 🌐 **Portfólio:** *(Em desenvolvimento)*
 - 💼 **Empresa:** TM Sempre Tecnologia
 - 📧 **E-mail:** `thiagonascimentobarbosa2001@gmail.com`
 - 💬 **WhatsApp:** [(62) 99604-6458](https://wa.me/5562996046458)
